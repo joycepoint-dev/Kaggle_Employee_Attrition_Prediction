@@ -1,0 +1,37 @@
+[
+  {
+    "source": "03_训练测试划分\\train_clean.csv",
+    "destination": "11_随机森林网格搜索\\train_clean.csv",
+    "sha256": "32794135572e938beb8f85dd1ac36b3f02ebff398682e03aff3c580b4e196c04"
+  },
+  {
+    "source": "03_训练测试划分\\test_clean.csv",
+    "destination": "11_随机森林网格搜索\\test_clean.csv",
+    "sha256": "29f5ca9145014207ca1f586887dc661f704c91e220cf4f7c73f82b9ef2d5954e"
+  },
+  {
+    "source": "05_归一化与编码\\train_encoded.csv",
+    "destination": "11_随机森林网格搜索\\train_original.csv",
+    "sha256": "83ddb807af6c2285d8ba9d77ee1fa9bc063728fae539098b2c5324cee7c4768b"
+  },
+  {
+    "source": "05_归一化与编码\\test_encoded.csv",
+    "destination": "11_随机森林网格搜索\\test_encoded.csv",
+    "sha256": "1d72b8306bd0bf41afc4a1f3d06ecf51a3fcfa43ded35afee386989a2dde6a20"
+  },
+  {
+    "source": "06_欠采样\\train_under.csv",
+    "destination": "11_随机森林网格搜索\\train_under.csv",
+    "sha256": "338993ff8761131ff236ca7014344b845ebf2ea49a05199d05032f3a70ef5ac4"
+  },
+  {
+    "source": "07_过采样\\train_over.csv",
+    "destination": "11_随机森林网格搜索\\train_over.csv",
+    "sha256": "8bba466757a1e13f002c9aa889b9e331bab53bf80dec43245426f18c56d53c3f"
+  },
+  {
+    "source": "05_归一化与编码\\preprocessor.joblib",
+    "destination": "11_随机森林网格搜索\\preprocessor.joblib",
+    "sha256": "88c0b25b6f0b63aceb606a358c8dde38cb20c4368ab0d16112f4477c49d3aea8"
+  }
+]

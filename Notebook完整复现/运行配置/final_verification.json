@@ -1,0 +1,15 @@
+{
+  "notebook_format": "valid",
+  "code_cells": 31,
+  "executed_in_order": true,
+  "error_outputs": 0,
+  "all_code_cells_have_chinese_comments": true,
+  "embedded_png_outputs": 11,
+  "model_configurations": 20,
+  "saved_png_files": 49,
+  "saved_model_files_including_preprocessor_and_selected_copy": 22,
+  "root_png_files": 0,
+  "raw_csv_matches_original": true,
+  "metrics_match_step_version": true,
+  "notebook_size_mb": 1.54
+}

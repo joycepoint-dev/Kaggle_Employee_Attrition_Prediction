@@ -1,0 +1,61 @@
+[
+  {
+    "model_id": "xgboost",
+    "model": "XGBoost",
+    "selected_parameters": {
+      "subsample": 0.85,
+      "scale_pos_weight": 1.0,
+      "reg_lambda": 1,
+      "n_estimators": 500,
+      "min_child_weight": 3,
+      "max_depth": 2,
+      "learning_rate": 0.02,
+      "gamma": 0.3,
+      "colsample_bytree": 0.7
+    },
+    "cv_average_precision": 0.6543109362970043,
+    "candidate_count": 24,
+    "fit_count": 120
+  },
+  {
+    "model_id": "logistic_regression",
+    "model": "逻辑回归",
+    "selected_parameters": {
+      "penalty": "l2",
+      "class_weight": null,
+      "C": 0.1
+    },
+    "cv_average_precision": 0.6426977501537203,
+    "candidate_count": 10,
+    "fit_count": 50
+  },
+  {
+    "model_id": "decision_tree",
+    "model": "决策树",
+    "selected_parameters": {
+      "min_samples_split": 2,
+      "min_samples_leaf": 10,
+      "max_depth": 4,
+      "criterion": "entropy",
+      "class_weight": "balanced"
+    },
+    "cv_average_precision": 0.3951208405378264,
+    "candidate_count": 16,
+    "fit_count": 80
+  },
+  {
+    "model_id": "random_forest",
+    "model": "随机森林",
+    "selected_parameters": {
+      "n_estimators": 600,
+      "min_samples_split": 10,
+      "min_samples_leaf": 5,
+      "max_features": "sqrt",
+      "max_depth": null,
+      "class_weight": "balanced_subsample"
+    },
+    "cv_average_precision": 0.5851161679547788,
+    "candidate_count": 16,
+    "fit_count": 80
+  }
+]

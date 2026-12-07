@@ -1,0 +1,164 @@
+{
+  "success": true,
+  "code_cells": 31,
+  "completed_code_cells": 31,
+  "seconds": 191.55725510000048,
+  "python_executable": "D:\\program\\kaggle员工离职预测\\复现项目\\00_运行配置\\.venv\\Scripts\\python.exe",
+  "cells": [
+    {
+      "cell_index": 2,
+      "execution_count": 1,
+      "seconds": 0.017245099999854574
+    },
+    {
+      "cell_index": 4,
+      "execution_count": 2,
+      "seconds": 7.29280270000163
+    },
+    {
+      "cell_index": 5,
+      "execution_count": 3,
+      "seconds": 0.007577500000479631
+    },
+    {
+      "cell_index": 7,
+      "execution_count": 4,
+      "seconds": 0.0688083999993978
+    },
+    {
+      "cell_index": 8,
+      "execution_count": 5,
+      "seconds": 0.09401129999969271
+    },
+    {
+      "cell_index": 10,
+      "execution_count": 6,
+      "seconds": 0.020433300000149757
+    },
+    {
+      "cell_index": 12,
+      "execution_count": 7,
+      "seconds": 0.024428500000794884
+    },
+    {
+      "cell_index": 14,
+      "execution_count": 8,
+      "seconds": 3.3734484999986307
+    },
+    {
+      "cell_index": 15,
+      "execution_count": 9,
+      "seconds": 2.42146159999902
+    },
+    {
+      "cell_index": 16,
+      "execution_count": 10,
+      "seconds": 1.4067938000007416
+    },
+    {
+      "cell_index": 17,
+      "execution_count": 11,
+      "seconds": 0.9023095000011381
+    },
+    {
+      "cell_index": 19,
+      "execution_count": 12,
+      "seconds": 0.07499219999954221
+    },
+    {
+      "cell_index": 21,
+      "execution_count": 13,
+      "seconds": 0.15077779999774066
+    },
+    {
+      "cell_index": 23,
+      "execution_count": 14,
+      "seconds": 0.1964425999976811
+    },
+    {
+      "cell_index": 25,
+      "execution_count": 15,
+      "seconds": 0.19538470000043162
+    },
+    {
+      "cell_index": 26,
+      "execution_count": 16,
+      "seconds": 0.007502000000386033
+    },
+    {
+      "cell_index": 27,
+      "execution_count": 17,
+      "seconds": 0.009805199999391334
+    },
+    {
+      "cell_index": 29,
+      "execution_count": 18,
+      "seconds": 6.991041100001894
+    },
+    {
+      "cell_index": 31,
+      "execution_count": 19,
+      "seconds": 1.4977848999988055
+    },
+    {
+      "cell_index": 32,
+      "execution_count": 20,
+      "seconds": 36.333870300000854
+    },
+    {
+      "cell_index": 34,
+      "execution_count": 21,
+      "seconds": 3.6588714999998047
+    },
+    {
+      "cell_index": 36,
+      "execution_count": 22,
+      "seconds": 29.046441700000287
+    },
+    {
+      "cell_index": 37,
+      "execution_count": 23,
+      "seconds": 9.146620400002575
+    },
+    {
+      "cell_index": 39,
+      "execution_count": 24,
+      "seconds": 71.78440159999809
+    },
+    {
+      "cell_index": 40,
+      "execution_count": 25,
+      "seconds": 11.307345600002009
+    },
+    {
+      "cell_index": 42,
+      "execution_count": 26,
+      "seconds": 0.2024416000022029
+    },
+    {
+      "cell_index": 44,
+      "execution_count": 27,
+      "seconds": 0.01682230000005802
+    },
+    {
+      "cell_index": 46,
+      "execution_count": 28,
+      "seconds": 0.5015244999995048
+    },
+    {
+      "cell_index": 47,
+      "execution_count": 29,
+      "seconds": 0.26661109999986365
+    },
+    {
+      "cell_index": 49,
+      "execution_count": 30,
+      "seconds": 0.029044900002190843
+    },
+    {
+      "cell_index": 51,
+      "execution_count": 31,
+      "seconds": 0.011840099999972153
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "step": "10_随机森林默认参数",
+  "seed": 42,
+  "python": "3.12.13",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scikit-learn": "1.7.2",
+    "imbalanced-learn": "0.14.0",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0",
+    "scipy": "1.18.1"
+  },
+  "inputs": {
+    "train_clean.csv": {
+      "sha256": "32794135572e938beb8f85dd1ac36b3f02ebff398682e03aff3c580b4e196c04",
+      "bytes": 151263,
+      "rows": 1029,
+      "columns": 32
+    },
+    "test_clean.csv": {
+      "sha256": "29f5ca9145014207ca1f586887dc661f704c91e220cf4f7c73f82b9ef2d5954e",
+      "bytes": 65150,
+      "rows": 441,
+      "columns": 32
+    },
+    "test_encoded.csv": {
+      "sha256": "1d72b8306bd0bf41afc4a1f3d06ecf51a3fcfa43ded35afee386989a2dde6a20",
+      "bytes": 197437,
+      "rows": 441,
+      "columns": 53
+    },
+    "train_original.csv": {
+      "sha256": "83ddb807af6c2285d8ba9d77ee1fa9bc063728fae539098b2c5324cee7c4768b",
+      "bytes": 458256,
+      "rows": 1029,
+      "columns": 53
+    },
+    "train_under.csv": {
+      "sha256": "338993ff8761131ff236ca7014344b845ebf2ea49a05199d05032f3a70ef5ac4",
+      "bytes": 143937,
+      "rows": 332,
+      "columns": 53
+    },
+    "train_over.csv": {
+      "sha256": "8bba466757a1e13f002c9aa889b9e331bab53bf80dec43245426f18c56d53c3f",
+      "bytes": 741259,
+      "rows": 1726,
+      "columns": 53
+    },
+    "preprocessor.joblib": {
+      "sha256": "88c0b25b6f0b63aceb606a358c8dde38cb20c4368ab0d16112f4477c49d3aea8",
+      "bytes": 8679
+    }
+  }
+}

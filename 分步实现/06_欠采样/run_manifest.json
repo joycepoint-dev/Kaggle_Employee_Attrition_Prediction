@@ -1,0 +1,29 @@
+{
+  "step": "06_欠采样",
+  "seed": 42,
+  "python": "3.12.13",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scikit-learn": "1.7.2",
+    "imbalanced-learn": "0.14.0",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0",
+    "scipy": "1.18.1"
+  },
+  "inputs": {
+    "train_encoded.csv": {
+      "sha256": "83ddb807af6c2285d8ba9d77ee1fa9bc063728fae539098b2c5324cee7c4768b",
+      "bytes": 458256,
+      "rows": 1029,
+      "columns": 53
+    },
+    "test_encoded.csv": {
+      "sha256": "1d72b8306bd0bf41afc4a1f3d06ecf51a3fcfa43ded35afee386989a2dde6a20",
+      "bytes": 197437,
+      "rows": 441,
+      "columns": 53
+    }
+  }
+}

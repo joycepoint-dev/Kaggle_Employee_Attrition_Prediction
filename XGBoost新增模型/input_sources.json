@@ -1,0 +1,27 @@
+{
+  "说明": "这些文件是创建 XGBoost 独立目录时复制或汇总得到的冻结输入；运行 run.py 时不跨目录读取。",
+  "inputs": [
+    {
+      "file": "raw.csv",
+      "source": "../WA_Fn-UseC_-HR-Employee-Attrition.csv",
+      "sha256": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659"
+    },
+    {
+      "file": "baseline_results.csv",
+      "source": "../分步实现/13_模型评估与比较/model_comparison.csv",
+      "sha256": "6a1a58dc297bb1102eab9aa6ec60c653570a8e51f3fb5c81cb9456d4bf9c6914"
+    },
+    {
+      "file": "baseline_predictions.csv",
+      "source_files": [
+        "分步实现/13_模型评估与比较/input_08_predictions.csv",
+        "分步实现/13_模型评估与比较/input_09_predictions.csv",
+        "分步实现/13_模型评估与比较/input_10_predictions.csv",
+        "分步实现/13_模型评估与比较/input_11_predictions.csv",
+        "分步实现/13_模型评估与比较/input_12_predictions.csv"
+      ],
+      "sha256": "717d8768adb5608e07786992a1d291584099048c5af0a3d3946d3b0f2b1daffe",
+      "rows": 8820
+    }
+  ]
+}

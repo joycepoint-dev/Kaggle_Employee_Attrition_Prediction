@@ -1,0 +1,2 @@
+﻿model_id,accuracy,precision,recall,f1,roc_auc,average_precision,balanced_accuracy,tn,fp,fn,tp
+全部预测未离职,0.8390022675736961,0.0,0.0,0.0,0.5,0.16099773242630386,0.5,370,0,71,0

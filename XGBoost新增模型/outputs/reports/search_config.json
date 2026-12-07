@@ -1,0 +1,47 @@
+[
+  {
+    "model_id": "xgboost_random_original",
+    "candidate_count": 20,
+    "fit_count": 100,
+    "selected_parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 1,
+      "n_estimators": 200,
+      "min_child_weight": 1,
+      "max_depth": 2,
+      "learning_rate": 0.05,
+      "gamma": 0.1,
+      "colsample_bytree": 0.7
+    }
+  },
+  {
+    "model_id": "xgboost_random_under",
+    "candidate_count": 20,
+    "fit_count": 100,
+    "selected_parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 5,
+      "n_estimators": 200,
+      "min_child_weight": 5,
+      "max_depth": 2,
+      "learning_rate": 0.05,
+      "gamma": 0,
+      "colsample_bytree": 0.7
+    }
+  },
+  {
+    "model_id": "xgboost_random_over",
+    "candidate_count": 20,
+    "fit_count": 100,
+    "selected_parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 5,
+      "n_estimators": 200,
+      "min_child_weight": 5,
+      "max_depth": 2,
+      "learning_rate": 0.05,
+      "gamma": 0,
+      "colsample_bytree": 0.7
+    }
+  }
+]

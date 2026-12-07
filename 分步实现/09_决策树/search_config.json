@@ -1,0 +1,209 @@
+[
+  {
+    "model_id": "09_default_original",
+    "search_scope": "standard",
+    "candidate_count": 1,
+    "fit_count": 5,
+    "selection_metric": "accuracy",
+    "search_space": {},
+    "selected_model_parameters": {
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": null,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "random_state": 42,
+      "splitter": "best"
+    }
+  },
+  {
+    "model_id": "09_default_under",
+    "search_scope": "standard",
+    "candidate_count": 1,
+    "fit_count": 5,
+    "selection_metric": "accuracy",
+    "search_space": {},
+    "selected_model_parameters": {
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": null,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "random_state": 42,
+      "splitter": "best"
+    }
+  },
+  {
+    "model_id": "09_default_over",
+    "search_scope": "standard",
+    "candidate_count": 1,
+    "fit_count": 5,
+    "selection_metric": "accuracy",
+    "search_space": {},
+    "selected_model_parameters": {
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": null,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "random_state": 42,
+      "splitter": "best"
+    }
+  },
+  {
+    "model_id": "09_grid_original",
+    "search_scope": "standard",
+    "candidate_count": 64,
+    "fit_count": 320,
+    "selection_metric": "accuracy",
+    "search_space": {
+      "criterion": [
+        "gini",
+        "entropy"
+      ],
+      "splitter": [
+        "best",
+        "random"
+      ],
+      "max_depth": [
+        3,
+        5,
+        7,
+        null
+      ],
+      "min_samples_split": [
+        2,
+        5
+      ],
+      "min_samples_leaf": [
+        1,
+        4
+      ]
+    },
+    "selected_model_parameters": {
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": 3,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "random_state": 42,
+      "splitter": "best"
+    }
+  },
+  {
+    "model_id": "09_grid_under",
+    "search_scope": "standard",
+    "candidate_count": 64,
+    "fit_count": 320,
+    "selection_metric": "accuracy",
+    "search_space": {
+      "criterion": [
+        "gini",
+        "entropy"
+      ],
+      "splitter": [
+        "best",
+        "random"
+      ],
+      "max_depth": [
+        3,
+        5,
+        7,
+        null
+      ],
+      "min_samples_split": [
+        2,
+        5
+      ],
+      "min_samples_leaf": [
+        1,
+        4
+      ]
+    },
+    "selected_model_parameters": {
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": 3,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 4,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "random_state": 42,
+      "splitter": "random"
+    }
+  },
+  {
+    "model_id": "09_grid_over",
+    "search_scope": "standard",
+    "candidate_count": 64,
+    "fit_count": 320,
+    "selection_metric": "accuracy",
+    "search_space": {
+      "criterion": [
+        "gini",
+        "entropy"
+      ],
+      "splitter": [
+        "best",
+        "random"
+      ],
+      "max_depth": [
+        3,
+        5,
+        7,
+        null
+      ],
+      "min_samples_split": [
+        2,
+        5
+      ],
+      "min_samples_leaf": [
+        1,
+        4
+      ]
+    },
+    "selected_model_parameters": {
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "entropy",
+      "max_depth": null,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 4,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "random_state": 42,
+      "splitter": "random"
+    }
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "step": "13_模型评估与比较",
+  "seed": 42,
+  "python": "3.12.13",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scikit-learn": "1.7.2",
+    "imbalanced-learn": "0.14.0",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0",
+    "scipy": "1.18.1"
+  },
+  "inputs": {
+    "test_encoded.csv": {
+      "sha256": "1d72b8306bd0bf41afc4a1f3d06ecf51a3fcfa43ded35afee386989a2dde6a20",
+      "bytes": 197437,
+      "rows": 441,
+      "columns": 53
+    },
+    "train_original.csv": {
+      "sha256": "83ddb807af6c2285d8ba9d77ee1fa9bc063728fae539098b2c5324cee7c4768b",
+      "bytes": 458256,
+      "rows": 1029,
+      "columns": 53
+    },
+    "input_08_metrics.csv": {
+      "sha256": "9d051115733f4af8fe5846d92553c437f5b1397169127e03bb40e8d17d1c956a",
+      "bytes": 1352,
+      "rows": 3,
+      "columns": 28
+    },
+    "input_09_metrics.csv": {
+      "sha256": "e35775665951fdb260415841a8609a7aa3bd7bf289d69d88f545a6578cd10a54",
+      "bytes": 2362,
+      "rows": 6,
+      "columns": 28
+    },
+    "input_10_metrics.csv": {
+      "sha256": "e008df35de989dab2ecb42fac146e3599f8c99fcb91bf0990baff0d10766def4",
+      "bytes": 1300,
+      "rows": 3,
+      "columns": 28
+    },
+    "input_11_metrics.csv": {
+      "sha256": "cc3c0c8a3bf18b17886de7cc3a42c3281146296d1c51742970ce58a8347fd140",
+      "bytes": 1688,
+      "rows": 4,
+      "columns": 28
+    },
+    "input_12_metrics.csv": {
+      "sha256": "c0e47bc769f43c6684f2ea6ec420cc70e208936d5274e52ca291d21e0c09d039",
+      "bytes": 1683,
+      "rows": 4,
+      "columns": 28
+    },
+    "input_08_predictions.csv": {
+      "sha256": "a3185e8933ad399f0452bb6b24bb5bb380b4ced8bdf18703c2baeed6d49156ee",
+      "bytes": 59638,
+      "rows": 1323,
+      "columns": 5
+    },
+    "input_09_predictions.csv": {
+      "sha256": "2a01a0c841ce612a639c5b8a45281eb81a240c0284cced7a92a9928c78467186",
+      "bytes": 91336,
+      "rows": 2646,
+      "columns": 5
+    },
+    "input_10_predictions.csv": {
+      "sha256": "cd89dd832efaa03aeb71cdd4d8a42e7e467d7583d9b6b800ab36e68ae1d7c8a8",
+      "bytes": 42437,
+      "rows": 1323,
+      "columns": 5
+    },
+    "input_11_predictions.csv": {
+      "sha256": "98008278d8bc1e94a6aea46c11c4ee6d9acacb90149c1c0930c18db905bdd410",
+      "bytes": 81042,
+      "rows": 1764,
+      "columns": 5
+    },
+    "input_12_predictions.csv": {
+      "sha256": "73a4f46e97e6338a474ca560df7de96fb5ed51d839b50f08b6998eb83081f444",
+      "bytes": 77083,
+      "rows": 1764,
+      "columns": 5
+    }
+  }
+}

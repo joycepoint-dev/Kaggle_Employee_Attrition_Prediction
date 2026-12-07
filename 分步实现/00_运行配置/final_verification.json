@@ -1,0 +1,116 @@
+{
+  "step_count": 13,
+  "model_count": 20,
+  "source_csv_unchanged": true,
+  "cross_validation_fits_in_delivered_searches": 1435,
+  "images_in_step_folders": 49,
+  "csv_files": 150,
+  "root_image_count": 0,
+  "standalone_run_verified": true,
+  "steps": [
+    {
+      "step": "01_数据检查",
+      "local_inputs": 1,
+      "copy_hash_checks": "passed",
+      "images": 1,
+      "csv_files": 4,
+      "models": 0
+    },
+    {
+      "step": "02_数据清洗",
+      "local_inputs": 1,
+      "copy_hash_checks": "passed",
+      "images": 0,
+      "csv_files": 2,
+      "models": 0
+    },
+    {
+      "step": "03_训练测试划分",
+      "local_inputs": 1,
+      "copy_hash_checks": "passed",
+      "images": 0,
+      "csv_files": 4,
+      "models": 0
+    },
+    {
+      "step": "04_探索性分析",
+      "local_inputs": 1,
+      "copy_hash_checks": "passed",
+      "images": 4,
+      "csv_files": 4,
+      "models": 0
+    },
+    {
+      "step": "05_归一化与编码",
+      "local_inputs": 2,
+      "copy_hash_checks": "passed",
+      "images": 0,
+      "csv_files": 5,
+      "models": 0
+    },
+    {
+      "step": "06_欠采样",
+      "local_inputs": 2,
+      "copy_hash_checks": "passed",
+      "images": 1,
+      "csv_files": 5,
+      "models": 0
+    },
+    {
+      "step": "07_过采样",
+      "local_inputs": 2,
+      "copy_hash_checks": "passed",
+      "images": 1,
+      "csv_files": 5,
+      "models": 0
+    },
+    {
+      "step": "08_逻辑回归",
+      "local_inputs": 7,
+      "copy_hash_checks": "passed",
+      "images": 6,
+      "csv_files": 18,
+      "models": 3
+    },
+    {
+      "step": "09_决策树",
+      "local_inputs": 7,
+      "copy_hash_checks": "passed",
+      "images": 12,
+      "csv_files": 27,
+      "models": 6
+    },
+    {
+      "step": "10_随机森林默认参数",
+      "local_inputs": 7,
+      "copy_hash_checks": "passed",
+      "images": 6,
+      "csv_files": 18,
+      "models": 3
+    },
+    {
+      "step": "11_随机森林网格搜索",
+      "local_inputs": 7,
+      "copy_hash_checks": "passed",
+      "images": 8,
+      "csv_files": 21,
+      "models": 4
+    },
+    {
+      "step": "12_随机森林随机搜索",
+      "local_inputs": 7,
+      "copy_hash_checks": "passed",
+      "images": 8,
+      "csv_files": 21,
+      "models": 4
+    },
+    {
+      "step": "13_模型评估与比较",
+      "local_inputs": 12,
+      "copy_hash_checks": "passed",
+      "images": 2,
+      "csv_files": 16,
+      "models": 0
+    }
+  ]
+}

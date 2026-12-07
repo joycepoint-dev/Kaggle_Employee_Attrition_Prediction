@@ -1,0 +1,8 @@
+{
+  "step": "08_逻辑回归",
+  "relocated_and_renamed_folder_run": "passed",
+  "csv_and_joblib_access_outside_step": "blocked_by_audit_hook",
+  "prediction_values_reproducible": true,
+  "prediction_csv_byte_identical": true,
+  "prediction_sha256": "a3185e8933ad399f0452bb6b24bb5bb380b4ced8bdf18703c2baeed6d49156ee"
+}

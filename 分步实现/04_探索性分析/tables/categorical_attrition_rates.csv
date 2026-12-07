@@ -1,0 +1,29 @@
+﻿category,attrition_rate,count,feature
+Non-Travel,0.08035714285714286,112,BusinessTravel
+Travel_Frequently,0.24324324324324326,185,BusinessTravel
+Travel_Rarely,0.15300546448087432,732,BusinessTravel
+Human Resources,0.20454545454545456,44,Department
+Research & Development,0.13323353293413173,668,Department
+Sales,0.21451104100946372,317,Department
+Human Resources,0.3333333333333333,18,EducationField
+Life Sciences,0.14797136038186157,419,EducationField
+Marketing,0.23275862068965517,116,EducationField
+Medical,0.14330218068535824,321,EducationField
+Other,0.08163265306122448,49,EducationField
+Technical Degree,0.19811320754716982,106,EducationField
+Female,0.14558472553699284,419,Gender
+Male,0.1721311475409836,610,Gender
+Healthcare Representative,0.05263157894736842,95,JobRole
+Human Resources,0.24324324324324326,37,JobRole
+Laboratory Technician,0.26373626373626374,182,JobRole
+Manager,0.05405405405405406,74,JobRole
+Manufacturing Director,0.0594059405940594,101,JobRole
+Research Director,0.018518518518518517,54,JobRole
+Research Scientist,0.13333333333333333,195,JobRole
+Sales Executive,0.18828451882845187,239,JobRole
+Sales Representative,0.4230769230769231,52,JobRole
+Divorced,0.10964912280701754,228,MaritalStatus
+Married,0.11949685534591195,477,MaritalStatus
+Single,0.25925925925925924,324,MaritalStatus
+No,0.11004126547455295,727,OverTime
+Yes,0.2847682119205298,302,OverTime

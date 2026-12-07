@@ -1,0 +1,7 @@
+**/__pycache__/
+.ipynb_checkpoints/
+运行配置/.mplconfig/
+运行配置/ipython/
+运行配置/jupyter/
+运行配置/runtime/
+运行配置/kernels/

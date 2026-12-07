@@ -1,0 +1,23 @@
+{
+  "search_mode": "standard",
+  "seed": 42,
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scikit-learn": "1.7.2",
+    "imbalanced-learn": "0.14.0",
+    "xgboost": "3.4.1"
+  },
+  "raw_sha256": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659",
+  "raw_unchanged": true,
+  "train_rows": 1029,
+  "test_rows": 441,
+  "train_test_overlap": 0,
+  "xgboost_models": 3,
+  "cv_fits": 300,
+  "main_model": "xgboost_random_original",
+  "best_baseline": "08_tuned_original",
+  "prediction_metric_checks": "passed",
+  "saved_model_reload": "passed"
+}

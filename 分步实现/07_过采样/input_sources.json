@@ -1,0 +1,12 @@
+[
+  {
+    "source": "05_归一化与编码\\train_encoded.csv",
+    "destination": "07_过采样\\train_encoded.csv",
+    "sha256": "83ddb807af6c2285d8ba9d77ee1fa9bc063728fae539098b2c5324cee7c4768b"
+  },
+  {
+    "source": "05_归一化与编码\\test_encoded.csv",
+    "destination": "07_过采样\\test_encoded.csv",
+    "sha256": "1d72b8306bd0bf41afc4a1f3d06ecf51a3fcfa43ded35afee386989a2dde6a20"
+  }
+]

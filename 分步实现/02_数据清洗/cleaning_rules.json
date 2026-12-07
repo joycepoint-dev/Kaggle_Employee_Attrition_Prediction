@@ -1,0 +1,15 @@
+{
+  "dropped": [
+    "EmployeeCount",
+    "EmployeeNumber",
+    "Over18",
+    "StandardHours"
+  ],
+  "label_mapping": {
+    "Yes": 1,
+    "No": 0
+  },
+  "audit_id": "_row_id",
+  "audit_id_source": "EmployeeNumber",
+  "feature_count": 30
+}

@@ -1,0 +1,14 @@
+{
+  "删除字段": [
+    "EmployeeCount",
+    "EmployeeNumber",
+    "Over18",
+    "StandardHours"
+  ],
+  "标签映射": {
+    "No": 0,
+    "Yes": 1
+  },
+  "审计编号": "_row_id",
+  "模型输入数": 30
+}

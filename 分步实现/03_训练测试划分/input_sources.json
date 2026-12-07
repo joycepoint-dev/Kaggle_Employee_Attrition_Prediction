@@ -1,0 +1,7 @@
+[
+  {
+    "source": "02_数据清洗\\cleaned.csv",
+    "destination": "03_训练测试划分\\cleaned.csv",
+    "sha256": "6846228c802056fee97cd97f63383448e1a0e34a4730ccfd128bc91815a89ea8"
+  }
+]

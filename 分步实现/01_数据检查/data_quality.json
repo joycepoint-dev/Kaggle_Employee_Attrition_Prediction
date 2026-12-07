@@ -1,0 +1,11 @@
+{
+  "rows": 1470,
+  "columns": 35,
+  "missing_cells": 0,
+  "duplicate_rows": 0,
+  "constant_columns": [
+    "EmployeeCount",
+    "Over18",
+    "StandardHours"
+  ]
+}

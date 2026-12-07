@@ -1,0 +1,29 @@
+{
+  "step": "05_归一化与编码",
+  "seed": 42,
+  "python": "3.12.13",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scikit-learn": "1.7.2",
+    "imbalanced-learn": "0.14.0",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0",
+    "scipy": "1.18.1"
+  },
+  "inputs": {
+    "train_clean.csv": {
+      "sha256": "32794135572e938beb8f85dd1ac36b3f02ebff398682e03aff3c580b4e196c04",
+      "bytes": 151263,
+      "rows": 1029,
+      "columns": 32
+    },
+    "test_clean.csv": {
+      "sha256": "29f5ca9145014207ca1f586887dc661f704c91e220cf4f7c73f82b9ef2d5954e",
+      "bytes": 65150,
+      "rows": 441,
+      "columns": 32
+    }
+  }
+}

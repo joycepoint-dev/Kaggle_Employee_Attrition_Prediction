@@ -1,0 +1,7 @@
+10_default_original: 开始 5 折训练集交叉验证
+10_default_original: AP=0.4164, ROC-AUC=0.7688, recall=0.1549
+10_default_under: 开始 5 折训练集交叉验证
+10_default_under: AP=0.3768, ROC-AUC=0.7640, recall=0.6761
+10_default_over: 开始 5 折训练集交叉验证
+10_default_over: AP=0.3956, ROC-AUC=0.7601, recall=0.1831
+完成: 10_随机森林默认参数

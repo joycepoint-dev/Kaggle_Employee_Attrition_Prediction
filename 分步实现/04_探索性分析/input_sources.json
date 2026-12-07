@@ -1,0 +1,7 @@
+[
+  {
+    "source": "03_训练测试划分\\train_clean.csv",
+    "destination": "04_探索性分析\\train_clean.csv",
+    "sha256": "32794135572e938beb8f85dd1ac36b3f02ebff398682e03aff3c580b4e196c04"
+  }
+]

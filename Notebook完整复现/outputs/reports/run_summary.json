@@ -1,0 +1,32 @@
+{
+  "search_mode": "standard",
+  "seed": 42,
+  "python": "3.12.13",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scikit-learn": "1.7.2",
+    "imbalanced-learn": "0.14.0",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0",
+    "scipy": "1.18.1"
+  },
+  "raw_csv_sha256": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659",
+  "raw_rows": 1470,
+  "raw_columns": 35,
+  "training_rows": 1029,
+  "test_rows": 441,
+  "under_rows": 332,
+  "over_rows": 1726,
+  "feature_count": 51,
+  "model_count": 20,
+  "prediction_rows": 8820,
+  "train_test_employee_overlap": 0,
+  "cross_validation_fit_count": 1435,
+  "selected_model": "08_tuned_original",
+  "metric_recalculation": "passed",
+  "saved_model_reload": "passed",
+  "png_count": 49,
+  "raw_csv_unchanged": true
+}

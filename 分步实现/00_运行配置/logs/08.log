@@ -1,0 +1,7 @@
+08_tuned_original: 开始 5 折训练集交叉验证
+08_tuned_original: AP=0.6092, ROC-AUC=0.8193, recall=0.4085
+08_tuned_under: 开始 5 折训练集交叉验证
+08_tuned_under: AP=0.4251, ROC-AUC=0.7756, recall=0.6901
+08_tuned_over: 开始 5 折训练集交叉验证
+08_tuned_over: AP=0.5532, ROC-AUC=0.8048, recall=0.6479
+完成: 08_逻辑回归

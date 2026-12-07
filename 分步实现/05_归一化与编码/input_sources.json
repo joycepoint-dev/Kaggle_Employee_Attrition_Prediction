@@ -1,0 +1,12 @@
+[
+  {
+    "source": "03_训练测试划分\\train_clean.csv",
+    "destination": "05_归一化与编码\\train_clean.csv",
+    "sha256": "32794135572e938beb8f85dd1ac36b3f02ebff398682e03aff3c580b4e196c04"
+  },
+  {
+    "source": "03_训练测试划分\\test_clean.csv",
+    "destination": "05_归一化与编码\\test_clean.csv",
+    "sha256": "29f5ca9145014207ca1f586887dc661f704c91e220cf4f7c73f82b9ef2d5954e"
+  }
+]

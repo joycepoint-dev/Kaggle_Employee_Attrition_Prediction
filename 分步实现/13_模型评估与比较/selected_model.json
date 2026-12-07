@@ -1,0 +1,8 @@
+{
+  "model_id": "08_tuned_original",
+  "selection_rule": "最高训练集五折平均 average_precision；并列按 model_id 排序",
+  "cv_average_precision": 0.6110548433877631,
+  "cv_ap_std": 0.0738503705138186,
+  "threshold": 0.5,
+  "test_used_for_selection": false
+}
